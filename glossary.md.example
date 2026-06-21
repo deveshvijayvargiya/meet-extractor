@@ -1,0 +1,29 @@
+# Glossary — recurring names + jargon, plus context for the notes writer.
+#
+# Copy to glossary.md and edit:   cp glossary.md.example glossary.md
+# glossary.md is git-ignored (it usually holds private names + context).
+#
+# Lines starting with '#' and blank lines are ignored.
+#
+# TERMS: any plain line (one term/name per line) is sent to Soniox as
+#   context.terms to improve recognition of names + domain words, and is also
+#   shown to Claude. Keep these short and specific.
+#
+# CONTEXT: lines starting with '>' are shown ONLY to Claude (for speaker
+#   attribution + notes); they are NOT sent to Soniox. Use these for roles and
+#   relationships that help interpret the meeting.
+
+# --- Names (examples — replace with your own) ---
+Priya Sharma
+Rohan Mehta
+Acme Corp
+
+# --- Domain / product jargon (examples) ---
+sprint retro
+Snowflake
+Databricks
+
+# --- Context for Claude (examples; not sent to Soniox) ---
+> Priya Sharma — engineering manager; runs the standup.
+> Rohan Mehta — backend developer on the payments team.
+> Acme Corp — the company; building a B2B analytics platform.

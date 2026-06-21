@@ -1,0 +1,43 @@
+# secrets - never commit
+.env
+*.env
+credentials.json
+token.json
+token.json.bak
+*credentials*.json
+*secret*.json
+*token*.json
+*.pem
+*.key
+*.p12
+*.pfx
+
+# runtime/local state
+state.json
+processed.json
+logs/
+output/
+work/
+sample/
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS/editor
+.DS_Store
+.vscode/
+.idea/
+
+# local agent config (Claude Code) — keep local; don't publish
+.claude/
+.claude/settings.local.json
+
+# sensitive/private glossary
+glossary.md
+
+# runtime lock files
+.run.lock
+*.lock
